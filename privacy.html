@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy | Manjunath JK</title><meta name="robots" content="noindex"><link rel="icon" href="./monogram.svg">
+<style>
+@font-face{font-family:Space;src:url(./fonts/space-grotesk-latin-wght-normal.woff2) format('woff2')}
+body{background:#0b0d10;color:#f5f8fc;font:1.05rem/1.65 system-ui,sans-serif;margin:0 auto;max-width:40rem;padding:clamp(2rem,7vw,5rem) 6vw}
+strong,h1,h2{font:560 1.35rem/1.2 Space,system-ui,sans-serif;letter-spacing:-.03em}h1{font-size:clamp(2.65rem,6vw,4.2rem);margin:3rem 0 1.5rem}h2{margin:2rem 0 .6rem}
+p{color:#c9ced7;margin:.5rem 0}a{color:#c1dbfa;text-underline-offset:.3em}a:first-child{text-decoration:none}
+@media(prefers-color-scheme:light){body{background:#e9eef3;color:#101a28}p,a{color:#334860}}
+</style></head><body>
+<a href="./"><strong>Manjunath JK</strong></a>
+<main><h1>Privacy</h1>
+<p>I count views by approximate country, traffic source and estimated device type (mobile, tablet or desktop). I also count project detail opens, research page views and résumé requests. Repeat visits can count more than once.</p>
+<h2 id="visitors">How the visitor number works</h2>
+<p>The footer shows an estimated total since the visitor counter launched. A browser that allows counting saves a yes-or-no flag after its first successful homepage visit. No unique visitor ID is created. Reloading normally leaves the number unchanged. Using another device, a private window or clearing site data can count again. Shared browsers and blocked storage can reduce the estimate.</p>
+<p>Only one running number is public. It is kept separately from the private daily breakdowns, which cover 90 days. Opting out stops new counts on this device. Reading the total never adds a visit.</p>
+<h2>What the counter saves</h2>
+<p>The portfolio on GitHub Pages sends a category, such as a project name, to a Cloudflare Worker when analytics are enabled. Cloudflare processes the request and estimates the country from the network connection. Browser information is used only to estimate device type. The counter saves separate daily totals for each category, covering up to 90 days. It does not store names, email addresses, IP addresses, exact locations, device identifiers or referring URLs. It uses no tracking cookies.</p>
+<p>You can turn off counting on this browser below. Global Privacy Control or Do Not Track also opts you out. Your choice is stored on this device. Clearing site data resets it.</p>
+<button id="choice" type="button" hidden></button><p role="status" id="status"></p>
+<script>
+const choice=document.getElementById('choice'),statusLine=document.getElementById('status')
+function refresh(toggle){
+ try{
+  let off=localStorage.getItem('mjk-counts-off')==='1'
+  if(toggle){off=!off;localStorage.setItem('mjk-counts-off',off?'1':'0')}
+  const signal=navigator.globalPrivacyControl||navigator.doNotTrack==='1'||window.doNotTrack==='1'
+  choice.hidden=!!signal
+  choice.textContent=off?'Allow anonymous counts':'Turn off anonymous counts'
+  statusLine.textContent=signal?'Your browser has opted out.':off?'Counting is off on this device.':''
+ }catch{choice.hidden=true;statusLine.textContent='Storage is unavailable. Use your browser’s privacy settings to opt out.'}
+}
+choice.onclick=()=>refresh(true)
+refresh(false)
+</script>
+<style>button{font:inherit;color:inherit;background:none;border:1px solid currentColor;padding:.6rem 1rem;border-radius:3rem;cursor:pointer}</style><p>Only the portfolio owner can see the reports.</p>
+<h2>Site features</h2>
+<p>Your browser can save public pages, project files and documents for offline use. Clearing site data removes saved copies. Live GitHub updates and external links require a connection.</p>
+<p>Your browser remembers your theme and whether you have seen the intro. The GitHub activity panel loads public data from GitHub and github-contributions-api.jogruber.de. Those services and the hosting provider process network requests under their own policies.</p>
+<p>If you choose to email me, I receive the details you send.</p></main>
+</body></html>

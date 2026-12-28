@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://manjunath-2007.github.io/portfolio/sitemap.xml

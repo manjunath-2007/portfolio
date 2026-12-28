@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <script defer src="./portfolio.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DermaAI — ICSACS 2026 acceptance letter and research poster · Manjunath JK</title>
+<meta name="description" content="DermaAI, accepted at ICSACS 2026. A comparison of three vision models on a lesion-disjoint HAM10000 split, with Grad-CAM explanations.">
+<link rel="icon" href="./monogram.svg?v=13">
+<link rel="canonical" href="https://manjunath-2007.github.io/portfolio/dermaai.html">
+<meta property="og:title" content="DermaAI research · ICSACS 2026">
+<meta property="og:description" content="View the signed acceptance letter and the original research poster for paper ICSACS-614.">
+<meta property="og:image" content="https://manjunath-2007.github.io/portfolio/share.jpg">
+<meta property="og:url" content="https://manjunath-2007.github.io/portfolio/dermaai.html">
+<meta property="og:type" content="article">
+<style>
+@font-face{font-family:Space;src:url(./fonts/space-grotesk-latin-wght-normal.woff2) format('woff2');font-weight:300 700;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#090e16;color:#162636;font:1rem/1.55 system-ui,sans-serif}
+main,nav{width:min(95%,76rem);margin:auto}
+nav,header,footer,.row,.mast{display:flex;justify-content:space-between;align-items:center;gap:1em}
+nav{padding:1em 0;color:#f2f5fc}
+button,a{font:inherit;color:inherit;text-underline-offset:.24em;cursor:pointer}
+button{border:1px solid #55657c;border-radius:2em;background:none;padding:.5em 1em}
+main{background:#f1f5fb;margin-bottom:2em}
+header,footer,.hero,.grid,.byline{padding:1.4em 4.8%}
+header,.stamp,h3,footer{font:550 .9rem/1.45 Space,sans-serif;letter-spacing:.075em;text-transform:uppercase}
+header{border-bottom:1px solid #b1c0cd}
+.hero{background:#14253c;color:#f6faff;position:relative;overflow:hidden;padding-block:clamp(1.5rem,4.2vw,3.2rem);isolation:isolate}
+.hero svg{position:absolute;right:-14%;height:156%;top:-38%;z-index:-1;opacity:.68}
+h1,h2,h3,p{margin:0}
+h1{max-width:85%;font:500 clamp(1.45rem,2.65vw,2.3rem)/1.12 Space,sans-serif;letter-spacing:-.03em;text-wrap:balance}
+h1 b{display:block;font:normal clamp(3.8rem,9vw,7.4rem)/1 Georgia,serif;letter-spacing:-.065em;margin-bottom:.16em}
+h1 i{color:#b9d8ff;font-weight:400}
+.byline{border-bottom:1px solid #c8d2df}
+.byline b{font:560 1.12rem/1.55 Space,sans-serif}
+.byline p{color:#435975;margin-top:.32em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:7%;padding-block:2.25rem}
+h2{font:600 1.65em/1.15 Space,sans-serif;letter-spacing:-.04em;margin-bottom:.6em}
+h3{margin:1.65em 0 .6em;color:#335273}
+.grid p+p{margin-top:.7em}
+.split{display:flex;gap:3px;margin:.7em 0}
+.split span{height:.78rem;background:#1a3455;width:70%}
+.split span+span{background:#5884ab;width:15%}
+.split span:last-child{background:#92afc5}
+.row{font-variant-numeric:tabular-nums;padding:.43em 0;border-bottom:1px solid #cbd5df}
+.note{font-size:.934em;margin-top:.85em;color:#425572}
+footer{border-top:1px solid #b1c0cd;text-transform:none;letter-spacing:0}
+@media(max-width:780px){.grid{grid-template-columns:1fr;gap:2em}h1{max-width:100%}.hero svg{opacity:.28}footer,header{flex-wrap:wrap;gap:.4em}nav{font-size:.93rem}}
+@page{size:A4 portrait;margin:10mm}
+@media print{body{background:white;font-size:10pt;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{width:100%;margin:0}nav{display:none}.grid{grid-template-columns:1fr 1fr;gap:5%;padding-block:1.4em}.hero{padding-block:1.5em;color:#162636;background:white}.hero svg{display:none}h1{max-width:100%;font-size:16pt}h1 b{font-size:46pt}h1 i{color:#385279}header,footer,h3{font-size:9pt}.byline b{font-size:11pt}}
+main{background:none}
+article{scroll-margin-top:10rem}
+#poster{background:#f1f5fb}
+nav{font:500 .98rem/1.3 Space,sans-serif}
+.documents{display:flex;gap:.2rem;border-radius:2rem;background:#182333;padding:.25rem}
+.documents a{padding:.67rem 1.05rem;border-radius:2rem;text-decoration:none;text-align:center}
+.documents a[aria-current]{background:#edf4fe;color:#101b29}
+.documents a:not([aria-current]):hover,nav button:hover{background:#33435b}
+.back{text-decoration:none;color:#c4d6ec}
+.back:hover{text-decoration:underline}
+nav button{padding:.68rem 1rem}
+a:focus-visible,button:focus-visible{outline:3px solid #799fd1;outline-offset:2px}
+#letter{margin:auto;max-width:57rem;background:#fff;color:#15293a}
+.transcript{font:1.06rem/1.6 system-ui,sans-serif;padding:clamp(1.2rem,5vw,4.1rem) clamp(1.15rem,6vw,5rem);border-top:6px solid #347783}
+.letter-meta,.sign-off{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.4rem 1rem}
+.letter-meta{font:580 .87em/1.5 Space,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#215966}
+.transcript h1{font:600 clamp(1.48rem,3vw,2.2rem)/1.15 Space,sans-serif;letter-spacing:-.034em;max-width:none;margin:.65em 0 1em;padding-bottom:.85em;border-bottom:1px solid #c6d8db}
+.transcript sup{font-size:.58em}
+.transcript p+p{margin-top:1em}
+.paper-details{border-left:3px solid #407983;background:#edf4f6;margin:1.5em 0;padding:1.05em 1.25em}
+.paper-details h2{font-size:1.23em;color:#204958}
+.paper-details dl{display:grid;grid-template-columns:auto 1fr;gap:.55em 1.4em;margin:0;font-size:.96em}
+.paper-details dt{font-weight:580}
+.paper-details dd{margin:0}
+.sign-off{border-top:1px solid #c6d8db;margin-top:1.6em;padding-top:1.3em;font-size:.94em}
+.sign-off p+p{margin:0;text-align:right}
+.sign-off a{overflow-wrap:anywhere;color:#235762}
+@media screen and (max-width:860px){
+ nav{display:grid;grid-template-columns:1fr auto;gap:.85rem;font-size:.9rem}
+ .documents{grid-column:1/-1;grid-row:2}
+ .documents a{flex:1;padding:.68rem .18rem}
+ nav button{padding-inline:.82rem}
+}
+@media screen and (max-width:590px){
+ .transcript{font-size:1rem}
+ .paper-details dl{display:block}
+ .paper-details dd+dt{margin-top:.75em}
+ .sign-off p+p{text-align:left;margin-top:.7em}
+ .paper-details{padding:.9em}
+ .letter-meta{font-size:.8rem}
+}
+@media screen and (max-width:370px){nav{font-size:.83rem;gap:.5rem}.back{max-width:8rem}}
+@media print{
+ #letter,#poster{max-width:none;background:#fff}
+ .transcript{border-top:0;padding:0;font-size:11pt;line-height:1.45}
+ .transcript h1{font-size:20pt}
+ .paper-details,.sign-off{break-inside:avoid}
+}
+.actions{display:flex;align-items:center;gap:.4rem}
+.actions :is(a,button){display:grid;place-items:center;height:44px;min-width:44px;padding:0;border:1px solid #55657c;border-radius:50%;text-decoration:none}
+.actions svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round}
+.actions #original{border:0;border-radius:2rem;background:#edf4fe;color:#111c29;padding-inline:1rem;white-space:nowrap}
+.actions a:hover{background:#33435b}
+.actions #original:hover{background:#c2d7ee}
+.scan{display:block;background:#fff;cursor:zoom-in}
+.scan img{width:100%;height:auto;display:block}
+summary{cursor:pointer;font:500 1rem/1.4 Space,sans-serif;padding:1rem clamp(.8rem,3vw,2rem);background:#182333;color:#edf4fe}
+summary:hover{background:#23354c}
+summary:focus-visible{outline:2px solid #799fd1;outline-offset:-3px}
+@media screen{
+ #letter{max-width:48rem}
+ article[hidden]{display:none!important}
+ main:has(article:target) article:not(:target){display:none}
+}
+@media(max-width:980px){
+ nav{display:grid;grid-template-columns:1fr auto;gap:.85rem;font-size:.9rem}
+ .documents{grid-column:1/-1;grid-row:2}
+ .documents a{flex:1;padding:.68rem .18rem}
+}
+@media(max-width:480px){.back{max-width:7.2rem}.actions{gap:.24rem}.actions #original{padding-inline:.73rem}nav{gap:.65rem;font-size:.875rem}}
+@media(max-width:350px){.actions button{display:none}}
+@media print{
+ nav,article details{display:none!important}
+ .scan img{max-height:95vh;object-fit:contain}
+ @page{size:auto;margin:6mm}
+}
+</style>
+<link rel="manifest" href="./site.webmanifest">
+  </head>
+<body>
+<nav aria-label="Research documents">
+ <a class="back" href="./#research">Manjunath JK · Research</a>
+ <div class="documents">
+  <a href="#letter" aria-controls="letter">Acceptance letter</a>
+  <a href="#poster" aria-controls="poster">Research poster</a>
+ </div>
+ <div class="actions">
+  <a id="original" href="./DermaAI-Acceptance-Letter.pdf">Open PDF</a>
+  <a id="save" href="./DermaAI-Acceptance-Letter.pdf" download aria-label="Download PDF" title="Download PDF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
+  <button onclick="window.print()" aria-label="Print document" title="Print document"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17 10.5h1"/></svg></button>
+ </div>
+</nav>
+<main>
+<article id="letter" aria-label="ICSACS 2026 acceptance letter">
+ <a class="scan" href="./DermaAI-Acceptance-Letter.pdf" aria-label="Open signed acceptance letter PDF">
+  <img src="./dermaai-letter.jpg" alt="Signed letter from ICSACS confirming acceptance of DermaAI, paper 614, on 4 December 2026." width="1080" height="1534">
+ </a>
+ <details><summary>Read letter transcript</summary>
+ <div class="transcript">
+  <div class="letter-meta"><span>Acceptance letter · Transcript</span><span>ID: AL-ICSACS26081</span></div>
+  <h1>1<sup>st</sup> International Conference on Secure Automation, Cognitive Systems and Smart Technologies</h1>
+  <p>Dear Authors</p>
+  <p><strong>Renuka Sagar, Kavyasree K, Chidananda H, Asha Jyothi Panchala, Manjunath J Khatwate</strong></p>
+  <p>We are pleased to officially confirm the acceptance of your paper for inclusion in the proceedings of the 1<sup>st</sup> International Conference On Secure Automation, Cognitive Systems and Smart Technologies (ICSACS 2026). The conference will be held on 18 - December 2026.</p>
+  <section class="paper-details">
+   <h2>Paper Details</h2>
+   <dl>
+    <dt>Paper ID</dt><dd>ICSACS - 614</dd>
+    <dt>Paper Title</dt><dd>DermaAI: Lesion-Level Benchmarking of Pretrained CNNs for Cancer versus Non-Cancer Skin Lesion Classification with Grad-CAM Explanations</dd>
+    <dt>Date of Acceptance</dt><dd><time datetime="2026-12-04">04 December 2026</time></dd>
+   </dl>
+  </section>
+  <p>The conference proceedings will be published by Bentham Science and will be indexed in Scopus, ensuring wide visibility and academic recognition for your research contribution.</p>
+  <p>This acceptance is based on the successful completion of the initial review process. We sincerely appreciate your contribution to this prestigious event and look forward to your active participation at ICSACS 2026.</p>
+  <p>We eagerly anticipate your presentation at ICSACS 2026 and valuable contribution to the conference.</p>
+  <div class="sign-off">
+   <p>Warm regards,<br>Organizing Committee - ICSACS 2026<br><a href="mailto:icsacsconference@gmail.com">icsacsconference@gmail.com</a><br><a href="https://icsacs.com/">https://icsacs.com/</a></p>
+   <p><strong>Elakkiya.S</strong><br>Conference Coordinator<br>ICSACS 2026</p>
+  </div>
+ </div>
+ </details>
+</article>
+<article id="poster" aria-label="DermaAI research poster">
+ <a class="scan" href="./DermaAI-Poster.pdf" aria-label="Open original DermaAI poster PDF">
+  <img src="./dermaai-poster.jpg" alt="BITM announcement of the DermaAI paper acceptance at ICSACS 2026, with the five authors, research highlights and a project QR code." width="1754" height="987">
+ </a>
+ <details><summary>Read study summary and results</summary>
+<header><span>BITM · Ballari, India</span><span>Accepted paper · ICSACS 2026 · 614</span></header>
+<div class="hero">
+<svg aria-hidden="true" viewBox="0 0 560 560" fill="none" stroke="#99c5ec" stroke-width=".8"><g id="petal"><path d="M290 44C434 12 535 185 505 331S362 540 237 499 10 334 73 197 176 69 290 44Z"/></g></svg>
+<h1><b>Derma<i>AI</i></b>Lesion-Level Benchmarking of Pretrained CNNs for Cancer versus Non-Cancer Skin Lesion Classification with Grad-CAM Explanations</h1>
+</div>
+<div class="byline"><b>Manjunath J Khatwate · Renuka Sagar · Kavyasree K · Asha Jyothi Panchala · Chidananda H</b>
+<p>Ballari Institute of Technology and Management · Departments of AI &amp; Machine Learning and Computer Science &amp; Engineering</p></div>
+<div class="grid">
+<section><h2>Study summary</h2>
+<p>We compared three pretrained convolutional networks on 10,015 dermoscopic images from HAM10000. Each model classified images into two categories, cancer and non-cancer.</p>
+<h3>How we split the data</h3>
+<p>All images of a given lesion stayed in the same group. This prevented a model from seeing another view of a test lesion during training.</p>
+<div class="split" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="row">Training <strong>7,010 images</strong></div>
+<div class="row">Validation <strong>1,500 images</strong></div>
+<div class="row">Testing <strong>1,505 images</strong></div>
+<h3>Visual explanations</h3><p>Grad-CAM highlights the regions that contributed to a prediction. The Flask prototype displays the heatmap alongside the result.</p>
+</section>
+<section><h2>Test accuracy</h2>
+<h3>Exploratory benchmark</h3>
+<div class="row">ConvNeXt-Tiny <strong>90.43%</strong></div>
+<div class="row">EfficientNetB2 <strong>82.33%</strong></div>
+<div class="row">MobileNetV2 <strong>76.01%</strong></div>
+<p class="note">ConvNeXt-Tiny reached a ROC-AUC of 0.9437. Earlier test results influenced checkpoint selection, so the estimate may be optimistic.</p>
+<h3>Separately trained app models</h3>
+<div class="row">ConvNeXt-Tiny <strong>86.05%</strong></div>
+<div class="row">MobileNetV2 <strong>79.80%</strong></div>
+<p class="note">The two experiments used different training and evaluation procedures. Compare models within each group.</p>
+<h3>Scope</h3><p>DermaAI is a research prototype. Its predictions cannot establish or rule out a diagnosis.</p>
+</section></div>
+<footer><span>International Conference on Secure Automation, Cognitive Systems and Smart Technologies · 2026</span><a href="https://github.com/manjunath-2007/DermaAI-Skin-Cancer-Classification">Project repository</a></footer>
+ </details>
+</article>
+</main>
+<script>
+const links=document.querySelectorAll('.documents a')
+function showDocument(){
+ const current=location.hash==='#poster'?'poster':'letter'
+ const pdf=document.querySelector('#'+current+' .scan').getAttribute('href')
+ for(const action of document.querySelectorAll('.actions a'))action.href=pdf
+ for(const link of links){
+  const active=link.hash==='#'+current
+  document.getElementById(link.hash.slice(1)).hidden=!active
+  if(active)link.setAttribute('aria-current','page')
+  else link.removeAttribute('aria-current')
+ }
+ document.title='DermaAI · '+(current==='letter'?'Acceptance letter':'Research poster')+' · ICSACS 2026'
+ window.scrollTo(0,0)
+}
+window.addEventListener('hashchange',showDocument)
+showDocument()
+const petal=document.querySelector('#petal')
+for(let i=1;i<58;i++){
+ const copy=petal.cloneNode(true)
+ copy.removeAttribute('id')
+ copy.setAttribute('transform','translate(280 280) rotate('+i*2.1+') scale('+(1-i*.012)+') translate(-280 -280)')
+ copy.setAttribute('opacity',.9-i*.013)
+ petal.parentNode.append(copy)
+}
+</script>
+</body></html>
