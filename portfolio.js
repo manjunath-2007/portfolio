@@ -27,15 +27,17 @@
     navigator.onLine===false||window.top!==window.self||document.prerendering)
  }
  const seen='mjk-portfolio-counted-v1'
- async function count(event){
+ async function count(event,replay=false){
   if(!allowed())return
   const endpoint=new URL('/api/count',reports)
   endpoint.searchParams.set('event',event)
   let first=false
   if(event==='home'){
-   endpoint.searchParams.set('source',source())
+   endpoint.searchParams.set('source',replay?'On site':source())
+   // A manual replay is another dashboard view, never a first browser visit.
+   if(replay)endpoint.searchParams.set('replay','1')
    try{
-    if(localStorage.getItem(seen)!=='1'){
+    if(!replay&&localStorage.getItem(seen)!=='1'){
      localStorage.setItem(seen,'0')
      first=true
      endpoint.searchParams.set('first','1')
@@ -54,6 +56,19 @@
   if(location.pathname.endsWith('/dermaai.html'))return count('research')
   // Serialize simultaneous tabs where Web Locks are supported.
   pending=navigator.locks?.request?navigator.locks.request(seen,()=>count('home')).catch(()=>{}):count('home')
+ }
+ document.addEventListener('portfolio:replay',()=>{
+  if(!allowed())return
+  pending=Promise.all([pending,count('home',true)]).then(()=>undefined)
+  pending.then(()=>document.dispatchEvent(new Event('portfolio:refresh')))
+ })
+ window.readPortfolioViews=async()=>{
+  await pending
+  const response=await fetch(new URL('/api/views',reports),{credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',
+    redirect:'error',signal:globalThis.AbortSignal?.timeout?.(7000)})
+  if(!response.ok)return null
+  const {views}=await response.json()
+  return Number.isSafeInteger(views)&&views>=0?{total:views,kind:'view'}:null
  }
  window.readPortfolioVisitors=async()=>{
   await pending
